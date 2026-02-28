@@ -1,0 +1,598 @@
+@font-face {
+    font-family: 'Aeonik';
+    src: url('../assets/static/Aeonik-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Sora-bold';
+    src: url('../assets/static/Sora-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Semi-bold';
+    src: url('../assets/static/Sora-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/static/Inter_18pt-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Sora-regular';
+    src: url('../assets/static/Sora-Regular.ttf') format('truetype');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(13, 11, 20);
+}
+
+.logo {
+    width: 196px;
+    height: 32px;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.header-navlink {
+    font-family: 'Aeonik';
+    font-size: 16px;
+    font-weight: 400;
+    color: #CAD1E9;
+    text-decoration: none;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 6px 0;
+}
+
+a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #090EDB, #8D1EA2);
+    transition: width 0.4s cubic-bezier(.4, 0, .2, 1);
+}
+
+.header {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 12px;
+    width: 100%;
+    background: transparent;
+    margin-bottom: 20px;
+}
+
+.header-navlink:hover {
+    color: #ffffff;
+}
+
+a:hover::after {
+    width: 100%;
+}
+
+.navbar-button,
+.data-button,
+.button-action,
+.action-button,
+.second-section-button, .btn-plan-outline, .btn-plan-filled, .testimonials-button, .trail-button {
+    width: 155px;
+    height: 40px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    background:
+        linear-gradient(#0b0b1a, #0b0b1a) padding-box,
+        linear-gradient(90deg, #090EDB, #8D1EA2, #090EDB) border-box;
+    background-size: 200% 100%;
+    color: #CAD1E9;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.data-button {
+    width: 140px;
+    height: 26px;
+}
+
+.second-section-button {
+    width: 84px;
+    height: 26px;
+    font-size: 14px;
+    font-family: 'Aeonik';
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(202, 209, 233, 1);
+}
+
+button:hover {
+    background-position: 100% 0;
+    transform: translateY(-4px);
+    box-shadow:
+        0 0 20px rgba(9, 14, 219, 0.6),
+        0 0 40px rgba(141, 30, 162, 0.5);
+    color: #fff;
+}
+
+.testimonials-button {
+    width: 96px;
+    height: 26px;
+    font-family: 'Aeonik';
+    font-size: 14px;
+    color: rgba(202, 209, 233, 1);
+}
+
+.fist-section-card {
+    border: 1px solid rgba(27, 28, 54, 1);
+    width: 232px;
+    height: 64px;
+    border-radius: 16px;
+    color: rgba(202, 198, 221, 1);
+    font-family: 'Inter';
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+.first-section-image {
+    width: 44px;
+    height: 44px;
+}
+
+#first-card-box {
+    position: relative;
+}
+
+
+.hero-title {
+    font-family: 'Semi-Bold';
+    color: rgba(243, 60, 192, 1);
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 0%;
+}
+
+.privacy-underline {
+    color: rgba(67, 73, 255, 1);
+}
+
+.privacy-underline::after {
+    content: "";
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    width: 100%;
+    height: 12px;
+    background: rgba(141, 30, 162, 0.3);
+    z-index: -1;
+    border-radius: 4px;
+    filter: blur(2px);
+}
+
+.hero-description {
+    font-family: 'Aeonik';
+    font-size: 24px;
+    font-weight: 400;
+    color: rgba(202, 198, 221, 1);
+    line-height: 140%;
+    letter-spacing: 0%;
+}
+
+.action-button,
+.button-action {
+    width: 130px;
+    height: 40px;
+}
+
+.action-button, .btn-plan-filled {
+    background: RGBA(9, 14, 219, 1);
+    background: linear-gradient(90deg, rgba(9, 14, 219, 1) 19%, rgba(218, 36, 187, 1) 61%);
+    border: none;
+}
+
+.visual-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 10px;
+    backdrop-filter: blur(10px);
+}
+
+
+.dashboard-img {
+    height: 480px;
+}
+
+.dashboard-box {
+    margin-top: 150px;
+}
+
+.box-fist-sec {
+    position: relative;
+}
+
+#first-sec-left,
+#first-card-box-left {
+    position: absolute;
+    transform: translateY(-50%);
+    top: 28%;
+    left: 80px;
+}
+
+#first-sec-right,
+#first-card-box-right {
+    position: absolute;
+    transform: translateY(-50%);
+    top: 28%;
+    right: 30px;
+}
+
+
+.services-section {
+    padding: 100px 0;
+}
+
+
+.section-title {
+    font-family: 'Sora-bold';
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.second-section-text,
+.section-title-span {
+    font-family: 'Sora-bold';
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: rgba(202, 209, 233, 1);
+}
+
+.section-title-span {
+    background: linear-gradient(90deg,
+            rgba(9, 14, 219, 1),
+            rgba(141, 30, 162, 1));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.second-section-subtext {
+    font-family: 'Aeonik';
+    font-size: 24px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(202, 198, 221, 1);
+}
+
+.service-card {
+    height: 100%;
+    padding: 30px;
+    background-color: #0f0f2a;
+    border-radius: 24px;
+    border: 2px solid transparent;
+    background:
+        linear-gradient(#0b0b1a, #0b0b1a) padding-box,
+        linear-gradient(90deg, #090EDB, #8D1EA2, #090EDB) border-box;
+}
+
+.service-logo {
+    width: 52px;
+    height: 52px;   
+}
+
+.service-title,
+.service-subtext {
+    font-family: 'Aeonik';
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: #ffffff;
+    background-color: transparent;
+}
+
+.service-subtext {
+    font-size: 20px;
+    color: rgba(202, 198, 221, 1);
+    font-weight: 400;
+    background-color: transparent;
+    line-height: 140%;
+    margin-bottom: 50px;
+}
+
+.service-link {
+    font-family: 'Sora-bold';
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #ffffff;
+    text-decoration: none;
+    background: transparent;
+}
+
+
+.service-arrow {
+    width: 28px;
+    height: 28px;
+}
+
+
+.features-section {
+    padding: 100px 0;
+}
+
+.section-descrption {
+    font-family: 'Aeonik';
+    font-size: 24px;
+    color: rgba(202, 198, 221, 1);
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0%;
+}
+
+.corect-img {
+    width: 25px;
+    height: 25px;
+}
+
+.feature-title {
+    font-family: 'Aeonik';
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: #ffffff;
+}
+
+.group-img {
+    width: 40px;
+    height: 376px;
+}
+
+
+
+.feature-points li {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    font-family: 'Aeonik';
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(202, 198, 221, 1);
+}
+
+.group-img-second {
+    height: 355px;
+}
+
+.group-image-second {
+    height: 278px !important;
+    width: 504px;
+}
+
+
+.pricing-section {
+    padding: 100px 0;
+}
+
+.pricing-card, .pricing-card-featured {
+    background: #0B0A12;
+    background: linear-gradient(90deg, rgba(11, 10, 18, 1) 34%, rgba(25, 22, 46, 1) 70%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 32px;
+    height: 620px;
+    padding: 20px 50px;
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+.pricing-card-featured {
+    height: 720px;
+}
+
+.btn-plan-filled {
+    width: 100%;
+    height: 40px;
+}
+
+.pricing-text {
+    font-family: 'Sora-bold';
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 48px;
+    letter-spacing: 0%;
+    color: #ffffff;
+    background: transparent;
+}
+
+
+.plan-desc {
+    font-family: 'Aeonik';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: #CAC6DD;
+    background-color: transparent;
+}
+
+.plan-price {
+    font-family: 'Sora-bold';
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 68px;
+    letter-spacing: 0%;
+    color: #ffffff;
+    background-color: transparent;
+}
+
+.btn-plan-outline {
+    width: 90%;
+    height: 40px;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+}
+
+.plan-features li {
+    font-family: 'Aeonik';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(202, 198, 221, 1);
+    background-color: transparent;
+}
+
+.testimonials-section {
+    width: 100%;
+    background-color: rgb(16, 16, 23);
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 300px;
+}
+
+.testimonials-card {
+    position: relative;
+}
+
+.nav-left {
+    position: absolute;
+    left: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.nav-right {
+    position: absolute;
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.pagnition-img {
+    width: 144px;
+    height: 24px;
+}
+
+
+.information-text {
+    font-family: 'Inter';
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: rgba(202, 198, 221, 1);
+    font-weight: 400;
+}
+
+.name-text {
+    font-family: 'Sora-bold';
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #ffffff;
+}
+
+.businesmen-text {
+    font-family: 'Aeonik';
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(157, 155, 166, 1);
+}
+
+.pic-logo {
+    width: 44px;
+    height: 44px;
+}
+
+.future-title {
+    font-family: 'Sora-bold';
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 120%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+}
+
+.future-text {
+    font-family: 'Sora-regular';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: rgba(202, 198, 221, 1);
+}
+
+#start-button {
+    width: 138px;
+    height: 40px;
+}
+
+.future-section {
+    margin-bottom: 250px;
+}
+
+.nav-ul {
+    list-style: none;
+}
+
+.nav-ul li {
+    margin-right: 60px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav-ul li:last-child {
+    margin-right: 0;
+}
+
+
+.footer-links {
+    text-decoration: none;
+    font-family: 'Sora-bold';
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 4%;
+    color: rgba(202, 198, 221, 1);
+    text-transform: uppercase;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    border: 1px solid rgb(25, 24, 34);
+}
+
+.footer-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.footer-text {
+    font-family: 'Sora-regular';
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: rgba(202, 198, 221, 1);
+}
