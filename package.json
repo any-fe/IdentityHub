@@ -26,7 +26,6 @@
     "globals": "^15.15.0",
     "sass": "^1.66.1",
     "sass-embedded": "^1.87.0",
-    "sass-embedded-win32-x64": "^1.87.0",
     "vite": "^6.2.0"
   }
 }
